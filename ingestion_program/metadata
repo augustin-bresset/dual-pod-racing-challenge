@@ -1,0 +1,2 @@
+command: python3 ingestion.py $input $output $program $ingestion_program
+description: "Ingestion — Dual Pod Racing Challenge"

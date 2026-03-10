@@ -1,0 +1,45 @@
+version: 2
+
+title: Dual Pod Racing Challenge
+description: pages/competition_description.md
+image: logo.png
+registration_auto_approve: True
+
+terms: pages/terms.md
+
+pages:
+  - title: Description
+    file: pages/description.md
+  - title: Démarrage rapide
+    file: pages/quickstart.md
+  - title: Format de soumission
+    file: pages/submission_format.md
+
+tasks:
+  - index: 0
+    name: Racing
+    description: Simulation sur 20 cartes avec ennemis.
+    scoring_program: scoring_program/
+    reference_data: reference_data/
+
+phases:
+  - index: 1
+    name: Phase principale
+    description: Soumettez votre fichier submission.py dans une archive zip.
+    start: 2026-03-10
+    end: 2026-05-30
+    max_submissions_per_day: 5
+    max_submissions: 100
+    tasks:
+      - 0
+    public_data: public_data/
+
+leaderboards:
+  - title: Classement
+    key: main
+    columns:
+      - title: Score
+        key: Score
+        index: 0
+        sorting: desc
+        numeric_format: "%.4f"

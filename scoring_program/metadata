@@ -1,0 +1,2 @@
+command: python3 score.py $input $output
+description: "Scoring — Dual Pod Racing Challenge"
